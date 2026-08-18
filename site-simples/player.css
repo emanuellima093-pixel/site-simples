@@ -1,0 +1,17 @@
+.player { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #061621; border-radius: 30px; box-shadow: 0 20px 45px rgb(6 18 28 / .2); }
+.player video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.player::after { position: absolute; inset: 0; pointer-events: none; content: ""; background: linear-gradient(180deg, transparent 48%, rgb(4 12 18 / .06) 60%, rgb(4 12 18 / .72)); }
+.progresso { position: absolute; z-index: 2; right: 5%; bottom: 22%; left: 5%; width: 90%; height: 4px; appearance: none; accent-color: #fff; cursor: pointer; }
+.progresso::-webkit-slider-runnable-track { height: 4px; background: rgb(255 255 255 / .55); border-radius: 10px; }
+.progresso::-webkit-slider-thumb { width: 12px; height: 12px; margin-top: -4px; appearance: none; background: #fff; border-radius: 50%; }
+.controles { position: absolute; z-index: 3; right: 5%; bottom: 8%; left: 5%; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #fff; }
+.controles button { color: #fff; font-size: 1rem; background: transparent; border: 0; }
+.acoes-esquerda, .acoes-direita { display: flex; align-items: center; gap: 7px; }
+.canal-avatar { display: grid; width: 38px; height: 38px; place-items: center; color: #222; background: #f6c719; border: 3px solid #43779a; border-radius: 50%; }
+.descricao, .inscrever, .acoes-direita { padding: 9px 12px; background: rgb(255 255 255 / .18) !important; border-radius: 22px !important; backdrop-filter: blur(8px); }
+.inscrever { background: rgb(255 255 255 / .35) !important; font-weight: bold; }
+.play { display: grid; flex: 0 0 51px; height: 51px; place-items: center; color: #222 !important; font-size: 1.05rem !important; background: #fff !important; border-radius: 50% !important; }
+.tempo { position: absolute; z-index: 3; right: 5%; bottom: 3%; color: #fff; font-size: .72rem; text-shadow: 0 1px 2px #000; }
+.legenda { font-size: .7rem !important; font-weight: bold; }
+@media (max-width: 700px) { .player { border-radius: 18px; }.acoes-direita button:not(.volume):not(.tela-cheia) { display: none; }.descricao, .inscrever { display: none; }.progresso { bottom: 25%; }.controles { right: 4%; bottom: 9%; left: 4%; }.tempo { right: 4%; } }
+@media (max-width: 420px) { .canal-avatar { width: 31px; height: 31px; }.play { flex-basis: 42px; height: 42px; }.volume { display: none; }.progresso { bottom: 28%; } }
