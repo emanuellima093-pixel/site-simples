@@ -1,0 +1,4 @@
+.aprovacao { display:flex; width:54px; height:4px; overflow:hidden; margin:0 3px; background:rgb(255 255 255 / .35); border-radius:99px; }
+.aprovacao .positivos { width:82%; background:#fff; }.aprovacao .negativos { flex:1; background:#394047; }
+.acoes-direita button { width:28px; height:28px; padding:0; opacity:.9; }.acoes-direita button:hover { opacity:1; transform:scale(1.08); }
+@media(max-width:700px){.aprovacao{display:none}}

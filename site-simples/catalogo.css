@@ -1,0 +1,9 @@
+.categorias { display: grid; gap: 38px; }
+.categoria-titulo { margin: 0 0 14px; font-size: 1.25rem; }
+.categoria-grade { display: grid; grid-template-columns: minmax(280px, 520px); justify-content: center; gap: 24px; }
+.categoria-grade .thumb { border-radius: 8px; }
+.categoria-grade .info { gap: 8px; padding-top: 8px; }
+.categoria-grade .avatar { flex-basis: 30px; height: 30px; font-size: .55rem; border-radius: 0; }
+.categoria-grade .info h3 { font-size: .85rem; }
+.categoria-grade .info p { font-size: .72rem; }
+@media (max-width: 560px) { .categoria-grade { grid-template-columns: 1fr; } }
